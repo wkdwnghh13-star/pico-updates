@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="p1co (피코) 개인정보처리방침 — 기기 위치는 날씨와 주변 장소 조회에만 사용하고 서버에 저장하지 않습니다.">
+<title>p1co (피코) 개인정보처리방침</title>
+<style>
+  :root { --bg:#F7F6FC; --card:#FFFFFF; --ink:#1A1730; --muted:#5B5678; --line:#E6E2F3; --accent:#6D5BFF; --accent2:#9B8CFF; --soft:#F0EDFF; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Nanum Gothic", sans-serif; font-size: 16px; line-height: 1.75; line-break: keep-all; word-break: keep-all; }
+  .hero { background: linear-gradient(135deg, #17132B 0%, #2A1F5E 55%, #6D5BFF 130%); color: #fff; padding: 44px 20px 40px; }
+  .hero-in { max-width: 780px; margin: 0 auto; }
+  .brand { display: inline-flex; align-items: baseline; gap: 8px; font-weight: 800; letter-spacing: -.02em; font-size: 15px; color: #CFC6FF; }
+  .brand b { font-size: 26px; color: #fff; }
+  h1 { font-size: clamp(26px, 5vw, 36px); margin: 14px 0 8px; letter-spacing: -.02em; line-height: 1.25; }
+  .hero p { margin: 0; color: #D9D3FF; font-size: 15px; }
+  .hero .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .pill { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 5px 12px; font-size: 13px; color: #fff; font-weight: 600; }
+  main { max-width: 780px; margin: 0 auto; padding: 24px 20px 72px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 24px 8px; margin: 0 0 16px; box-shadow: 0 6px 24px rgba(34, 24, 90, .05); }
+  .summary { border-color: var(--accent2); background: linear-gradient(180deg, #fff, var(--soft)); }
+  h2 { font-size: 20px; margin: 0 0 12px; letter-spacing: -.01em; color: #1B1547; }
+  h2 .num { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; background: var(--accent); color: #fff; border-radius: 9px; font-size: 14px; font-weight: 800; margin-right: 8px; vertical-align: 2px; }
+  h3 { font-size: 16px; margin: 18px 0 6px; color: #241C5C; }
+  p { margin: 0 0 14px; color: #2B2650; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin: 5px 0; color: #2B2650; }
+  .muted { color: var(--muted); font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 16px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--soft); color: #3A2F86; font-weight: 700; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  code { background: #F1EFFA; border-radius: 6px; padding: 2px 6px; font-size: 13.5px; font-family: ui-monospace, Menlo, Consolas, monospace; color: #4A3AC4; }
+  a { color: #4D3BE8; text-decoration: none; border-bottom: 1px solid #CDC5FF; }
+  a:hover { border-bottom-color: #4D3BE8; }
+  .mail { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; padding: 8px 14px; border-radius: 10px; border: 0; letter-spacing: .01em; }
+  .note { background: #FFF8E9; border: 1px solid #F5DFAF; border-radius: 12px; padding: 12px 14px; font-size: 14px; color: #6B4E12; margin: 0 0 14px; }
+  footer { max-width: 780px; margin: 0 auto; padding: 0 20px 56px; color: var(--muted); font-size: 13px; text-align: center; }
+  .toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
+  .toc a { background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; font-size: 13px; color: #3A2F86; border-bottom: 1px solid var(--line); }
+  @media (max-width: 560px) {
+    .card { padding: 20px 16px 6px; border-radius: 14px; }
+    table, thead, tbody, tr, th, td { display: block; width: 100%; }
+    thead { display: none; }
+    tr { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+    th { border-bottom: 0; }
+    td { border-bottom: 0; padding-top: 2px; }
+    td:first-child { font-weight: 700; background: var(--soft); padding-top: 8px; }
+  }
+  @media print { .hero { background: #fff; color: #000; padding: 0 0 16px; } .hero p, .brand, .brand b, .pill { color: #000; } .pill { border-color: #999; } body { background: #fff; } .card { box-shadow: none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand"><b>p1co</b> · 피코</div>
+    <h1>개인정보처리방침</h1>
+    <p>p1co(피코)는 회원가입이 없고, 이름·전화번호·이메일 같은 개인정보를 서버로 수집하지 않습니다.<br>위치는 날씨와 주변 장소를 찾을 때만 쓰고 저장하지 않습니다.</p>
+    <div class="meta">
+      <span class="pill">앱명 · p1co (피코)</span>
+      <span class="pill">패키지 · kr.pico.app</span>
+      <span class="pill">버전 · 2.4.0</span>
+      <span class="pill">시행일 · 2026년 12월 24일</span>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="card summary" aria-label="요약">
+    <h2>한눈에 보기</h2>
+    <ul>
+      <li><b>회원가입·로그인 없음.</b> 계정, 이름, 전화번호, 이메일, 연락처, 사진, 마이크, 카메라, 광고 ID를 수집하지 않습니다.</li>
+      <li><b>기기 위치</b>는 날씨 자동 분석(기상청 격자 변환)과 주변 장소 조회에만 사용합니다. 좌표를 서버에 저장하지 않으며, 위치 없이도 앱의 모든 추천이 동작합니다.</li>
+      <li><b>찜·봤어요·취향·설정</b>은 사용자의 기기 안에만 저장됩니다. 서버로 보내지 않습니다.</li>
+      <li><b>광고·제휴·유료 구독 없음</b> — 현재는 무료 배포 버전입니다.</li>
+      <li>문의·삭제 요청: <a class="mail" href="mailto:p1coofficialkr@gmail.com">p1coofficialkr@gmail.com</a></li>
+    </ul>
+    <div class="toc" aria-label="목차">
+      <a href="#s1">1. 수집 항목</a><a href="#s2">2. 이용 목적</a><a href="#s3">3. 제3자 서비스</a><a href="#s4">4. 보관·파기</a><a href="#s5">5. 이용자 권리</a><a href="#s6">6. 아동</a><a href="#s7">7. 변경·문의</a>
+    </div>
+  </section>
+
+  <section class="card" id="s1">
+    <h2><span class="num">1</span>수집하는 항목</h2>
+    <table>
+      <thead><tr><th>항목</th><th>권한·방식</th><th>어디에 저장되나</th></tr></thead>
+      <tbody>
+        <tr><td>기기 위치<br>(대략적·정확한 위치)</td><td><code>ACCESS_COARSE_LOCATION</code><br><code>ACCESS_FINE_LOCATION</code><br>앱 첫 실행 때 한 번 요청</td><td>기기 안에서만 사용. 날씨는 기상청 격자(nx, ny)로 변환해 그 값만 기기에 보관하고 좌표 자체는 저장하지 않습니다. 주변 장소 조회 시 현재 좌표를 서버 프록시로 전달하지만 <b>서버에 장기 저장하지 않습니다.</b></td></tr>
+        <tr><td>주변 장소 검색어<br>· 좌표</td><td>카카오 로컬 API (서버 프록시 경유 시)</td><td>실시간 응답만 앱 화면에 표시. 서버·기기에 저장하지 않습니다.</td></tr>
+        <tr><td>찜 · 봤어요 · 별로예요 · 취향 프로필 · 설정</td><td>기기 저장소(localStorage)</td><td>기기 안에만. 서버 전송 없음.</td></tr>
+        <tr><td>사용 통계(선택)</td><td>기본 꺼짐(옵트인)</td><td>켜도 기기 안에만 기록. 서버 전송 없음.</td></tr>
+      </tbody>
+    </table>
+    <div class="note"><b>수집하지 않는 것:</b> 이름, 전화번호, 이메일 주소, 계정 식별자, 연락처, 사진·파일, 마이크, 카메라, 광고 ID(AAID). p1co는 회원가입·로그인이 없습니다.</div>
+    <div class="muted">위치 권한을 거부하거나 위치를 받지 못하면 서울(격자 60,127)을 기본값으로 자동 대체하며, 추천·검색·찜 등 모든 기능은 그대로 동작합니다. 위치 권한은 기기 설정의 앱 권한에서 언제든 철회할 수 있습니다.</div>
+  </section>
+
+  <section class="card" id="s2">
+    <h2><span class="num">2</span>이용 목적</h2>
+    <ul>
+      <li><b>날씨 자동 분석</b>: 기기 위치를 기상청 격자로 변환해 지금 날씨를 조회하고 추천 이유에 반영합니다.</li>
+      <li><b>주변 장소 안내</b>: FOOD·DATE·GO·PLAY 추천과 관련해 현재 위치에서 가까운 장소(장소명·거리·주소)를 실시간으로 보여줍니다.</li>
+      <li><b>추천·기록</b>: 찜·봤어요·좋아요·별로예요 기록을 기기 안에서 계산해 개인화 추천에 사용합니다.</li>
+      <li><b>업데이트 확인</b>: 앱을 켤 때 새 화면(웹 번들)·새 버전·원격 설정이 있는지 확인합니다.</li>
+    </ul>
+    <p>위 목적 외로 정보를 이용하거나 판매·제공하지 않습니다.</p>
+  </section>
+
+  <section class="card" id="s3">
+    <h2><span class="num">3</span>제3자 서비스 · 외부 요청</h2>
+    <p>앱은 아래 서비스에 <b>요청을 보내고 응답을 표시</b>합니다. 계정 정보나 사용 기록을 보내지 않습니다.</p>
+    <table>
+      <thead><tr><th>서비스</th><th>보내는 것</th><th>받는 것</th></tr></thead>
+      <tbody>
+        <tr><td>기상청 (weather.go.kr · 공공데이터포털 단기예보)</td><td>격자 좌표(nx, ny)</td><td>기온·하늘·강수·풍속</td></tr>
+        <tr><td>Open-Meteo · MET Norway (폴백)</td><td>좌표(기상청 조회 실패 시)</td><td>현재 날씨</td></tr>
+        <tr><td>Google News RSS (한국어)</td><td>검색어</td><td>기사 제목·출처·시각·원문 링크</td></tr>
+        <tr><td>카카오 로컬 (서버 프록시 경유, 선택)</td><td>검색어·현재 좌표</td><td>장소명·거리·주소·지도 링크</td></tr>
+        <tr><td>GitHub (wkdwnghh13-star/pico-updates)</td><td>앱 버전 코드</td><td>update.json · 웹 번들 · 원격 설정(공지·플래그)</td></tr>
+        <tr><td>TMDB (작품 정보·포스터 출처)</td><td>요청 없음(앱에 포함된 작품 정보) · 개발자 테스트 모드에서 키를 직접 입력한 경우에만 조회 요청</td><td>작품 정보·포스터</td></tr>
+        <tr><td>외부 OTT·지도·쇼핑·배달 앱·웹</td><td>사용자가 버튼을 누를 때만 해당 앱/웹을 엽니다</td><td>해당 서비스 화면</td></tr>
+      </tbody>
+    </table>
+    <p class="muted"><b>TMDB 고지</b>: 이 제품은 TMDB API를 사용하지만 TMDB의 보증이나 인증을 받지 않았습니다. This product uses the TMDB API but is not endorsed or certified by TMDB. 작품 포스터·정보의 권리는 각 권리자에게 있으며, p1co는 OTT·지도·쇼핑몰과 공식 제휴 관계가 아닙니다. 자세한 출처는 앱 <b>MY → 출처 및 라이선스</b>에서 확인할 수 있습니다.</p>
+  </section>
+
+  <section class="card" id="s4">
+    <h2><span class="num">4</span>보관 기간과 파기</h2>
+    <ul>
+      <li>p1co는 개인정보를 보관하는 자체 서버(DB)를 운영하지 않습니다.</li>
+      <li>기기 안의 기록(찜·봤어요·취향·설정)은 <b>MY → 데이터 초기화</b> 또는 앱 삭제로 언제든 완전히 지워집니다.</li>
+      <li>위치 좌표는 저장하지 않으며, 주변 장소 조회 응답은 화면 표시 후 폐기됩니다(세션 메모리만 사용).</li>
+      <li>업데이트 확인·원격 설정 요청은 GitHub 공개 파일 조회이며 사용자 식별 정보를 포함하지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="s5">
+    <h2><span class="num">5</span>이용자의 권리와 요청 방법</h2>
+    <ul>
+      <li>기기 안 기록의 열람·백업은 <b>MY → 기록 백업·복원</b>, 삭제는 <b>MY → 데이터 초기화</b>에서 직접 할 수 있습니다.</li>
+      <li>권리 침해 우려 콘텐츠의 삭제·정정 요청, 개인정보 관련 문의·불만은 아래 이메일로 접수하며, 확인 후 지체 없이 처리합니다.</li>
+    </ul>
+    <p><a class="mail" href="mailto:p1coofficialkr@gmail.com">p1coofficialkr@gmail.com</a></p>
+  </section>
+
+  <section class="card" id="s6">
+    <h2><span class="num">6</span>아동의 개인정보</h2>
+    <p>p1co는 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다. 보호자가 요청하면 지체 없이 관련 기록을 확인·삭제합니다.</p>
+  </section>
+
+  <section class="card" id="s7">
+    <h2><span class="num">7</span>변경 고지 · 무료 베타 안내 · 문의</h2>
+    <ul>
+      <li>이 방침이 바뀌면 시행일보다 먼저 앱 공지와 이 페이지로 알립니다.</li>
+      <li>현재 버전은 <b>무료 베타</b>로 광고·제휴 링크·유료 구독이 없습니다. 추후 수익화로 전환할 때는 그 전에 이 방침(제3자 서비스·수집 항목)을 갱신하고 앱 안에 공지합니다. 전환 전 TMDB 상업 라이선스·JustWatch 파트너 계약 등 필요한 권리·라이선스를 먼저 확보합니다.</li>
+      <li>운영: p1co (피코) · 문의: <a href="mailto:p1coofficialkr@gmail.com">p1coofficialkr@gmail.com</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  p1co (피코) · 개인정보처리방침 v2.4.0 · 시행일 2026년 12월 24일 · <a href="mailto:p1coofficialkr@gmail.com">p1coofficialkr@gmail.com</a>
+</footer>
+</body>
+</html>
