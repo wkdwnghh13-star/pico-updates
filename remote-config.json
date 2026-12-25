@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:20:00+09:00",
+  "updatedAt": "2026-12-25T18:00:00+09:00",
   "app": "pico",
   "releaseMode": "free_beta",
   "freeBeta": true,
@@ -8,8 +8,8 @@
   "affiliateLinksEnabled": false,
   "proSubscriptionEnabled": false,
   "tmdbCommercialMode": false,
-  "minVersionCode": 14,
-  "minVersion": "2.5.1",
+  "minVersionCode": 15,
+  "minVersion": "2.5.2",
   "minVersionNotice": "",
   "kakaoProxyUrl": "",
   "notices": []
